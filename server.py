@@ -4,6 +4,7 @@ import serial
 
 PORT = "COM3"   # Windows: COMx из Arduino IDE 
                 # Linux: /dev/ttyUSB0 или /dev/ttyACM0
+                # порт см. в настройках
 ser = serial.Serial(PORT, 9600, timeout=1)
 time.sleep(2)  
 ser.reset_input_buffer()
